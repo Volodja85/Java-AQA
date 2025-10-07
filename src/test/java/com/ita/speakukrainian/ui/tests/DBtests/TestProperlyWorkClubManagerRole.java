@@ -7,7 +7,7 @@ import com.ita.speakukrainian.ui.pages.MyliavkyClubPage;
 import com.ita.speakukrainian.ui.popup.RedactClubMaliavkyPopUp;
 import com.ita.speakukrainian.ui.testruners.BaseTestRunner;
 import com.ita.speakukrainian.utils.jdbc.entity.ClubsEntity;
-import com.ita.speakukrainian.utils.jdbc.services.ClubsService;;
+import com.ita.speakukrainian.utils.jdbc.services.ClubsService;
 import io.qameta.allure.Issue;
 import jdk.jfr.Description;
 import org.apache.commons.lang.StringUtils;

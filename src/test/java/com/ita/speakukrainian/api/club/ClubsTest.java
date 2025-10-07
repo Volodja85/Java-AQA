@@ -20,6 +20,7 @@ import org.testng.reporters.Files;
 
 import java.io.File;
 import java.io.IOException;
+import java.io.InputStream;
 import java.util.Arrays;
 
 public class ClubsTest {

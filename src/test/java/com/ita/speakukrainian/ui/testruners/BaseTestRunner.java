@@ -26,7 +26,7 @@ public class BaseTestRunner {
         if (valueProvider == null) {
             valueProvider = new ValueProvider();
         }
-        WebDriverManager.chromedriver().setup();
+        WebDriverManager.chromedriver().setup();        
         driver = new ChromeDriver();
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
         driver.manage().window().maximize();

@@ -23,6 +23,7 @@ public class CenterTests extends BaseApiTestRunner {
     @BeforeClass
     public void beforeClass() {
         SignInRequest credentials = new SignInRequest(valueProvider.getAdminEmail(), valueProvider.getAdminPassword());
+        System.out.println(valueProvider.getAdminEmail()+"  ,  "+ valueProvider.getAdminPassword());
         SignInClient client = new SignInClient();
         Response response = client.successSingInRequest(credentials);
         SignInResponse signInResponse = response.as(SignInResponse.class);

@@ -18,6 +18,7 @@ import org.testng.reporters.Files;
 
 import java.io.File;
 import java.io.IOException;
+import java.io.InputStream;
 
 
 public class Test469 extends BaseApiTestRunner {
